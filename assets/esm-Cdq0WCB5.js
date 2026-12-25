@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BVWEZwYy.js","./dist-WqJyy259.js","./definitions-CEWMPoWI.js"])))=>i.map(i=>d[i]);
+import{r}from"./dist-WqJyy259.js";import{n,t}from"./definitions-CEWMPoWI.js";import{n as e}from"./preload-helper-Tajvzt7p.js";var i=r(`Haptics`,{web:()=>e(()=>import(`./web-BVWEZwYy.js`).then(r=>()=>new r.HapticsWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{i as Haptics,t as ImpactStyle,n as NotificationType};

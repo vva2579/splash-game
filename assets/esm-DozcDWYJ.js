@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BmITqPxB.js","./dist-WqJyy259.js"])))=>i.map(i=>d[i]);
+import{r as e}from"./dist-WqJyy259.js";import{n}from"./preload-helper-Tajvzt7p.js";var t=e(`ScreenOrientation`,{web:()=>n(()=>import(`./web-BmITqPxB.js`).then(e=>()=>new e.ScreenOrientationWeb),__vite__mapDeps([0,1]),import.meta.url)});export{t as ScreenOrientation};

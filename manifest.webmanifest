@@ -1,0 +1,26 @@
+{
+ "id": "./",
+ "name": "Splash",
+ "short_name": "Splash",
+ "description": "A bright multiplayer paint battle, 1v1 to 4v4. Cover more floor than the other team.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": ["fullscreen", "standalone"],
+ "orientation": "landscape",
+ "background_color": "#10243e",
+ "theme_color": "#10243e",
+ "categories": ["games"],
+ "icons": [
+  { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ],
+ "screenshots": [
+  { "src": "shots/match.jpg", "sizes": "1688x780", "type": "image/jpeg", "form_factor": "wide", "label": "A 4v4 match on Sky Depot" },
+  { "src": "shots/lobby.jpg", "sizes": "1688x780", "type": "image/jpeg", "form_factor": "wide", "label": "The lobby" },
+  { "src": "shots/match.jpg", "sizes": "1688x780", "type": "image/jpeg", "label": "A 4v4 match on Sky Depot" },
+  { "src": "shots/lobby.jpg", "sizes": "1688x780", "type": "image/jpeg", "label": "The lobby" }
+ ]
+}
